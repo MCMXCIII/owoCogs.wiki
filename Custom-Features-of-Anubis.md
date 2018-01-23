@@ -1,2 +1,2 @@
-#Custom Features
-###Cryptocoin Price Checker
+# Custom Features
+### Cryptocoin Price Checker
