@@ -1,4 +1,5 @@
 ## Current Milestones
+* **Priority** - Pushing to Live
 * Creating some simple calculation features for Anubis.
 * Setting up and hooking social media APIs
 * Flesh out the docs with more details.
