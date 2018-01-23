@@ -1,5 +1,7 @@
 ## Current Milestones
 * **Priority** - Pushing to Live
+* Hooking live ticker data
+* Rewriting price alarm and hooking it to api.
 * Creating some simple calculation features for Anubis.
 * Setting up and hooking social media APIs
 * Flesh out the docs with more details.
