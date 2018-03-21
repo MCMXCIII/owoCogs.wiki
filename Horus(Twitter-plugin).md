@@ -8,3 +8,11 @@ Currently can be used using the following commands
 Commands: 
 creds:sets the api credentials so you can use the twitter api while inside of discord.
 getuser: Get info about twitter users 
+
+
+
+To use horus set the credentials and then link your twitter to start streaming tweets to discord you can add like so far
+I am currently working the following features:
+Posting to twitter from discord with horus.
+Quoting and replying to tweets via horus.
+
